@@ -1,0 +1,44 @@
+{
+  "photos": [
+    {
+      "file": "stoyka_administratora_avtoservisa_nordwest_v_svetlom_pomesch.jpg",
+      "description": "Стойка администратора автосервиса Nordwest в светлом помещении."
+    },
+    {
+      "file": "vnutrenniy_interer_pomescheniya_avtoservisa_s_retseptsiey_i_.jpg",
+      "description": "Внутренний интерьер помещения автосервиса с рецепцией и кофемашиной."
+    },
+    {
+      "file": "prostornoe_pomeschenie_avtomasterskoy_s_avtomobilyami_na_pod.jpg",
+      "description": "Просторное помещение автомастерской с автомобилями на подъёмниках."
+    },
+    {
+      "file": "prostornoe_pomeschenie_sovremennoy_avtomobilnoy_masterskoy_s.jpg",
+      "description": "Просторное помещение современной автомобильной мастерской с подъемниками и автомобилями."
+    },
+    {
+      "file": "avtomehanik_remontiruet_avtomobil_na_podemnike_v_avtoservise.jpg",
+      "description": "Автомеханик ремонтирует автомобиль на подъемнике в автосервисе"
+    },
+    {
+      "file": "svetloe_pomeschenie_avtoservisa_s_dvumya_podemnikami_i_smotr.jpg",
+      "description": "Светлое помещение автосервиса с двумя подъемниками и смотровой ямой."
+    },
+    {
+      "file": "siniy_avtomobil_na_podemnike_v_avtoservise.jpg",
+      "description": "Синий автомобиль на подъемнике в автосервисе"
+    },
+    {
+      "file": "avtomobilnyy_podemnik_i_stend_shod_razvala_v_pomeschenii_avt.jpg",
+      "description": "Автомобильный подъемник и стенд сход-развала в помещении автомастерской."
+    },
+    {
+      "file": "prostornoe_pomeschenie_avtoservisa_s_podemnikami_i_avtomobil.jpg",
+      "description": "Просторное помещение автосервиса с подъемниками и автомобилями"
+    },
+    {
+      "file": "gryaznyy_chernyy_pikap_na_podemnike_v_avtoservise.jpg",
+      "description": "Грязный черный пикап на подъемнике в автосервисе."
+    }
+  ]
+}
